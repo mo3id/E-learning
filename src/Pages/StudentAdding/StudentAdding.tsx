@@ -2,7 +2,7 @@ import { SearchOutlined } from "@ant-design/icons";
 import { Button, Drawer, Input, Tree } from "antd";
 import React, { useEffect, useRef, useState } from "react";
 import { Col, Container, Row } from "react-bootstrap";
-import styles from "./studentAdding.module.css";
+import styles from "./StudentAdding.module.css";
 import { DataNode } from "antd/es/tree";
 import FilterStudent from "../../Components/FilterStudent/FilterStudent";
 import { clearDataStudents, handleAsign, handleFilter, handleRemove, openDra, studentData, studentQueryClass, studentQueryGrade } from "../../Redux/Slices/AddStudentSlices/OpenDrawer";
@@ -286,4 +286,3 @@ export default function studentAdding() {
     </>
   );
 }
-

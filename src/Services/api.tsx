@@ -257,7 +257,7 @@ const demoAdapter = (config: any) => {
         id: 1,
         first_name: "Mohamed",
         last_name: "Eid",
-        courses: myCourses.map((course) => ({ name: course.name, grade: 85 })),
+        courses: myCourses.map((course) => ({ ...course, grade: 85 })),
         assessments: [],
       })
     );

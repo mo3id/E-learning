@@ -92,7 +92,8 @@ function LoginForm(props: PropsType) {
               <h2>Login</h2>
             </div>
             <p className="text-center small text-muted mb-0">
-              Demo account: student@elearning.dev / demo1234 (already filled in)
+              Sample account for this demo: student@elearning.dev / demo1234
+              (already filled in). Nothing is stored.
             </p>
             <label className="d-flex" htmlFor="email">
               Email or Phone
@@ -167,17 +168,14 @@ function LoginForm(props: PropsType) {
                 )}
               </button>
               <div className="d-flex flex-column align-items-center mt-2 mt-lg-0">
-                <button className={classes.forget} onClick={switchToForget}>
-                  Forget password
-                </button>
-                <Model
-                  classCustom="createBtnModel"
-                  clickString="Create Account"
-                ></Model>
+                <span
+                  className="small text-muted text-center"
+                  style={{ maxWidth: "15rem" }}
+                >
+                  Demo build: accounts cannot be created or reset here.
+                </span>
               </div>
             </div>
-
-            <SocialMediaButtons formType={"login"} />
 
             <div className="d-flex justify-content-center">
               Back to &nbsp;<Link to={"/"}>Home</Link>

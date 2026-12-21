@@ -1,5 +1,5 @@
 import CourseDetails from "../Pages/CourseDetails/CourseDetails";
-import StudentAdding from "../Pages/StudentAdding/studentAdding";
+import StudentAdding from "../Pages/StudentAdding/StudentAdding";
 import StudentModel from "./StudentModel/StudentModel";
 
 

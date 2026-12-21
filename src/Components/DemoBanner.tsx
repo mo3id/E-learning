@@ -2,6 +2,11 @@ export default function DemoBanner() {
   return (
     <div
       style={{
+        position: "fixed",
+        bottom: 0,
+        left: 0,
+        right: 0,
+        zIndex: 1080,
         background: "#111827",
         color: "#f9fafb",
         fontSize: "0.85rem",

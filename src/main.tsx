@@ -36,7 +36,7 @@ import UpdateCourse from "./Pages/Course/updateCourse/index.tsx";
 import CourseDetails from "./Pages/CourseDetails/CourseDetails.tsx";
 
 import ModulesCreation from "./Components/ModulesCreation/ModulesCreation.tsx";
-import StudentAdding from "./Pages/StudentAdding/studentAdding.tsx";
+import StudentAdding from "./Pages/StudentAdding/StudentAdding.tsx";
 import AllStudent from "./Pages/AllStudent/AllStudent.tsx";
 import CourseStudy from "./Pages/Course/courseStudy/index.tsx";
 // import StudentCourses from "./Components/dashboard/StudentDashboard/StudentCourses/StudentCourses.tsx";

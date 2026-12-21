@@ -29,8 +29,8 @@ interface MyFormValues {
 
 function LoginForm(props: PropsType) {
   const initialValues: MyFormValues = {
-    email: "",
-    password: "",
+    email: "student@elearning.dev",
+    password: "demo1234",
   };
 
   const loading = useAppSelector(Loading);
@@ -91,6 +91,9 @@ function LoginForm(props: PropsType) {
               <img srcSet="./images/loginlock.png" alt="" />
               <h2>Login</h2>
             </div>
+            <p className="text-center small text-muted mb-0">
+              Demo account: student@elearning.dev / demo1234 (already filled in)
+            </p>
             <label className="d-flex" htmlFor="email">
               Email or Phone
             </label>

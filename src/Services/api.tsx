@@ -45,6 +45,8 @@ const demoUser = {
   username: "mohamed.eid",
   email: "student@elearning.dev",
   role: "student",
+  grade: 3,
+  class: "A",
   photo: "/images/user.jpg",
   access_token: "demo-access-token",
 };

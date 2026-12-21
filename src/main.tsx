@@ -26,6 +26,7 @@ import {
 } from "./utiles/loaders.ts";
 import ResetPassword from "./Pages/ResetPassword/ResetPassword.tsx";
 import VerifyEmail from "./Pages/ResetPassword/VerifyEmail.tsx";
+import DemoNotice from "./Pages/DemoNotice/index.tsx";
 // import { loginLoader } from "./utiles/loaders.ts";
 import Success from "./Components/SocialMedia/SocialMediaAction/Success.tsx";
 import Failed from "./Components/SocialMedia/SocialMediaAction/Failed.tsx";
@@ -112,8 +113,8 @@ const router = createHashRouter([
           // },
         ],
       },
-      { path: "register", element: <Register />, loader: getRole },
-      { path: "verify", element: <VerfiyRegester />, loader: verifyEmail },
+      { path: "register", element: <DemoNotice /> },
+      { path: "verify", element: <DemoNotice /> },
       {
         path: "auth",
         element: "",
@@ -121,13 +122,11 @@ const router = createHashRouter([
           { path: "login", element: <Login />, loader: loginLoader },
           {
             path: "verify-email",
-            element: <VerifyEmail />,
-            loader: verifyEmail,
+            element: <DemoNotice />,
           },
           {
             path: "reset-password",
-            element: <ResetPassword />,
-            loader: verifyEmail,
+            element: <DemoNotice />,
           },
         ],
       },

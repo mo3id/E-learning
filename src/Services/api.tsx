@@ -150,11 +150,6 @@ const courseList = [
   },
 ];
 
-const myCourses = courseList.slice(0, 4).map((course, index) => ({
-  ...course,
-  pivot: { student_id: 1, course_id: course.id, progress: `${[72, 45, 90, 20][index]}` },
-}));
-
 const courseDetails = (id: string) => {
   const course = courseList.find((item) => String(item.id) === id) || courseList[0];
   return {
@@ -171,6 +166,12 @@ const courseDetails = (id: string) => {
       {
         id: 2,
         name: "Core concepts",
+        assessments: {
+          id: 11,
+          name: "Core concepts quiz",
+          module_id: 2,
+          course_id: 1,
+        },
         lessons: [
           { id: 3, name: "Your first project" },
           { id: 4, name: "Working with data" },
@@ -180,6 +181,12 @@ const courseDetails = (id: string) => {
       {
         id: 3,
         name: "Putting it together",
+        assessments: {
+          id: 12,
+          name: "Final project submission",
+          module_id: 3,
+          course_id: 1,
+        },
         lessons: [
           { id: 6, name: "Final project brief" },
           { id: 7, name: "Review and next steps" },
@@ -188,6 +195,15 @@ const courseDetails = (id: string) => {
     ],
   };
 };
+
+const myCourses = courseList.slice(0, 4).map((course, index) => ({
+  ...courseDetails(String(course.id)),
+  pivot: {
+    student_id: 1,
+    course_id: course.id,
+    progress: `${[72, 45, 90, 20][index]}`,
+  },
+}));
 
 const ok = (data: unknown) => ({ success: true, data, message: "ok" });
 
